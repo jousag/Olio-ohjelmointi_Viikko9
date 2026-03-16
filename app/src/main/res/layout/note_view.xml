@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal">
+
+    <LinearLayout
+        android:id="@+id/Note"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginTop="5dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/NoteIdText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#89C7E9"
+            android:text="ID" />
+
+        <TextView
+            android:id="@+id/NoteTimeAndDateText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Time and Date" />
+
+        <TextView
+            android:id="@+id/NoteTitleText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Note title" />
+
+        <TextView
+            android:id="@+id/NoteContentText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Content" />
+    </LinearLayout>
+</androidx.appcompat.widget.LinearLayoutCompat>
