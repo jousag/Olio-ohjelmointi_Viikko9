@@ -41,6 +41,7 @@ public class AddNoteActivity extends AppCompatActivity {
         if (!title.isEmpty() && !content.isEmpty()) {
             Note newNote = new Note(title, content);
             NoteStorage.getInstance().addNote(newNote);
+            finish();
         }
     }
 
